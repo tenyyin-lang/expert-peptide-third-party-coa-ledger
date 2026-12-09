@@ -109,6 +109,9 @@
 - [November 2026 Peptide & Solvent COA Update: 26 Verified Lyophilized Monomer, Blend, and Bacteriostatic Water Reports](https://expertpeptide.com/november-2026-peptide-batch-coa-update-26-reports/)
 - [Custom Peptide Synthesis Specifications: Purity Grades, Counterions, Modifications, and Batch QC](https://expertpeptide.com/custom-peptide-synthesis-specifications-purity-counterions-qc/)
 - [Bacteriostatic Water, Sterile Water, and Acetic Acid Water for Research Peptides: Analytical Specifications, pH, and Wholesale Sourcing](https://expertpeptide.com/research-peptide-reconstitution-solvents-bacteriostatic-sterile-acetic-acid-coa/)
+- [Lyophilized Peptide Storage Temperature: Ambient Transit, Fridge (2–8 °C), Freezer (−20 °C), and Vial Vacuum Integrity](https://expertpeptide.com/lyophilized-peptide-storage-temperature-transit-fridge-freezer-stability/)
+- [Wholesale Unlabeled Blank Peptide Vials and Private-Label Kits from China: B2B Cap-Color Coding, Lot Traceability, and COA Auditing](https://expertpeptide.com/wholesale-unlabeled-blank-peptide-vials-private-label-china-b2b-coa/)
+- [Bacteriostatic Water Shelf Life Once Punctured and Reconstituted Research Peptide Cold Stability (2–8 °C)](https://expertpeptide.com/bacteriostatic-water-opened-shelf-life-reconstituted-peptide-cold-stability/)
 
 ### Catalog & B2B Procurement Channels
 - **Product Categories**: [All Research Peptides](https://expertpeptide.com/product-category/peptides/) · [Lyophilized Peptide Vials](https://expertpeptide.com/product-category/peptides/lyophilized-peptides/) · [Research Compound Blends](https://expertpeptide.com/product-category/peptides/research-compound-blends/) · [Research Capsules](https://expertpeptide.com/product-category/peptides/peptide-capsules/) · [Laboratory Liquids](https://expertpeptide.com/product-category/peptides/laboratory-liquids/)
