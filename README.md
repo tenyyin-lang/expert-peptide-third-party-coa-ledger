@@ -101,6 +101,12 @@
 - [Lyophilized Research Peptides: TFA vs. Acetate Counterions, Cake Appearance, and COA Verification](https://expertpeptide.com/lyophilized-research-peptides-counterions-cake-coa/)
 - [How to Verify Multi-Compound Peptide Blend COAs](https://expertpeptide.com/how-to-verify-multi-compound-peptide-blend-coas/)
 - [Retatrutide, Tirzepatide, and Semaglutide: Receptor Targets and Batch COAs](https://expertpeptide.com/retatrutide-tirzepatide-semaglutide-coa-comparison/)
+- [CJC-1295 No DAC vs. CJC-1295 with DAC, Tesamorelin, Sermorelin, and Ipamorelin Blends: Structural Differences and Batch COAs](https://expertpeptide.com/cjc-1295-dac-vs-no-dac-tesamorelin-sermorelin-ipamorelin-coa/)
+- [GHK-Cu vs. AHK-Cu Copper Tripeptides: Coordination Chemistry, Lyophilized Cake Appearance, and Independent Batch COAs](https://expertpeptide.com/ghk-cu-vs-ahk-cu-copper-peptides-lyophilized-coa/)
+- [MOTS-c, SS-31 (Elamipretide), Humanin, NAD+, and 5-Amino-1MQ: Molecular Structure, Assay Basis, and Batch COAs](https://expertpeptide.com/mots-c-ss-31-humanin-nad-5-amino-1mq-analytical-coa/)
+- [Cagrilintide, CagriSema, RC10, and RTT60: Dual-Analogue Co-Lyophilization and Multi-Peak RP-HPLC Quantitation](https://expertpeptide.com/cagrilintide-cagrisema-rc10-rtt60-dual-peptide-blend-coa/)
+- [Semax, Adamax, Selank, and Semax / Selank Blends: Terminal Modifications, Pro-Gly-Pro Motifs, and Independent Batch COAs](https://expertpeptide.com/semax-vs-adamax-selank-neuropeptide-modifications-coa/)
+- [November 2026 Peptide & Solvent COA Update: 26 Verified Lyophilized Monomer, Blend, and Bacteriostatic Water Reports](https://expertpeptide.com/november-2026-peptide-batch-coa-update-26-reports/)
 - [Custom Peptide Synthesis Specifications: Purity Grades, Counterions, Modifications, and Batch QC](https://expertpeptide.com/custom-peptide-synthesis-specifications-purity-counterions-qc/)
 - [Bacteriostatic Water, Sterile Water, and Acetic Acid Water for Research Peptides: Analytical Specifications, pH, and Wholesale Sourcing](https://expertpeptide.com/research-peptide-reconstitution-solvents-bacteriostatic-sterile-acetic-acid-coa/)
 
