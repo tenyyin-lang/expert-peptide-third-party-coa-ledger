@@ -1,0 +1,93 @@
+{
+  "profile": "tabular-data-package",
+  "name": "expert-peptide-third-party-coa-ledger",
+  "title": "Expert Peptide — Independent Third-Party Analytical COA Ledger (RUO)",
+  "description": "Batch-specific independent third-party RP-HPLC purity, LC-MS identity, net content assay, and endotoxin/microbial analytical records from Freedom Diagnostics and Janoshik Analytical for research-use-only (RUO) peptides manufactured by Expert Peptide (expertpeptide.com).",
+  "homepage": "https://expertpeptide.com/third-party-coa/",
+  "version": "2026.12.08",
+  "keywords": [
+    "research-peptides",
+    "certificate-of-analysis",
+    "rp-hplc",
+    "lc-ms",
+    "analytical-chemistry",
+    "quality-control",
+    "lyophilized-peptides",
+    "research-use-only"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Expert Peptide Analytical Lab",
+      "path": "https://expertpeptide.com/",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "third-party-coa-ledger",
+      "path": "data/expertpeptide-third-party-coa-ledger.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Product Name",
+            "type": "string"
+          },
+          {
+            "name": "Product URL",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "COA Report URL",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "Testing Laboratory",
+            "type": "string"
+          },
+          {
+            "name": "Batch / Lot ID",
+            "type": "string"
+          },
+          {
+            "name": "Lab Report / Task ID",
+            "type": "string"
+          },
+          {
+            "name": "Report Date",
+            "type": "date"
+          },
+          {
+            "name": "Reported Purity",
+            "type": "string"
+          },
+          {
+            "name": "Reported Quantity / Assay",
+            "type": "string"
+          },
+          {
+            "name": "Analytical Notes",
+            "type": "string"
+          },
+          {
+            "name": "Original PDF URL",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Expert Peptide Independent Third-Party Analytical COA Ledger (RUO)"
+message: "If you reference this analytical dataset in laboratory procurement audits or indexing systems, please cite the canonical source below."
+type: dataset
+authors:
+  - name: "Expert Peptide Analytical Lab"
+    website: "https://expertpeptide.com/"
+url: "https://expertpeptide.com/third-party-coa/"
+repository-code: "https://github.com/tenyyin-lang/expert-peptide-third-party-coa-ledger"
+license: CC-BY-4.0
+version: "2026.12.08"
+date-released: "2026-12-08"
+keywords:
+  - "research peptides"
+  - "certificate of analysis"
+  - "RP-HPLC"
+  - "LC-MS"
+  - "quality control"
