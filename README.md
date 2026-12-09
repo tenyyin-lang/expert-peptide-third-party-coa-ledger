@@ -112,6 +112,9 @@
 - [Lyophilized Peptide Storage Temperature: Ambient Transit, Fridge (2–8 °C), Freezer (−20 °C), and Vial Vacuum Integrity](https://expertpeptide.com/lyophilized-peptide-storage-temperature-transit-fridge-freezer-stability/)
 - [Wholesale Unlabeled Blank Peptide Vials and Private-Label Kits from China: B2B Cap-Color Coding, Lot Traceability, and COA Auditing](https://expertpeptide.com/wholesale-unlabeled-blank-peptide-vials-private-label-china-b2b-coa/)
 - [Bacteriostatic Water Shelf Life Once Punctured and Reconstituted Research Peptide Cold Stability (2–8 °C)](https://expertpeptide.com/bacteriostatic-water-opened-shelf-life-reconstituted-peptide-cold-stability/)
+- [Net Peptide Content Calculation, Vial Overfill Tolerance, and Independent Third-Party COA Quantitation (RP-HPLC vs. Gross Cake Weight)](https://expertpeptide.com/net-peptide-content-calculation-vial-overfill-third-party-coa-testing/)
+- [TB-500 vs. Full-Length Thymosin Beta-4 (43-AA vs. 889 Da Fragment), BPC-157, and KPV: LC-MS Identity and Multi-Blend COAs](https://expertpeptide.com/tb-500-vs-thymosin-beta-4-bpc-157-kpv-glow-klow-lcms-coa/)
+- [5-Amino-1MQ, SLU-PP-332, BAM15, and IGF-1 LR3 Laboratory Solubility Matrix: Aqueous Salts, DMSO Stocks, and 0.6% Acetic Acid](https://expertpeptide.com/5-amino-1mq-slu-pp-332-bam15-igf-1-lr3-laboratory-solubility-matrix/)
 
 ### Catalog & B2B Procurement Channels
 - **Product Categories**: [All Research Peptides](https://expertpeptide.com/product-category/peptides/) · [Lyophilized Peptide Vials](https://expertpeptide.com/product-category/peptides/lyophilized-peptides/) · [Research Compound Blends](https://expertpeptide.com/product-category/peptides/research-compound-blends/) · [Research Capsules](https://expertpeptide.com/product-category/peptides/peptide-capsules/) · [Laboratory Liquids](https://expertpeptide.com/product-category/peptides/laboratory-liquids/)
